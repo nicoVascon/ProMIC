@@ -1,0 +1,11 @@
+# Folders used by the ProMIC code. install.sh copies this file to cdip_paths.yaml (git-ignored) and fills YOLO_SAM2;
+# fill in the others. Any entry can be overridden by the environment variable CDIP_<NAME>, e.g. CDIP_RESULTS.
+# Configs refer to these folders as ${CDIP_<NAME>}; README.md ("Data") lists what each one must contain.
+DATA: /path/to/datasets                    # original images (Lucchi++, Kasthuri++)
+JPEGAI_DATA: /path/to/jpeg-ai-data         # the datasets encoded with JPEG AI VM 6.1 (latents YHat_*.pt, decoded VM_*.png)
+JPEGAI_VM: /path/to/JPEG-AI/vm             # JPEG AI reference software (only to encode the datasets)
+WORKSPACE: /path/to/workspace              # CVC-ClinicDB tree and its dataset YAMLs
+RESULTS: /path/to/results                  # outputs: evaluations, trained models, tables; also the COCO annotation JSONs
+YOLO_SAM2: /path/to/ProMIC/repos/cdip-base_models/SAM2   # filled in by install.sh
+OPTUNA_DB: /path/to/optuna.db              # SQLite file of the Optuna hyper-parameter searches (training only)
+PRETRAINED: /path/to/pretrained            # pretrained weights (e.g. yolov8m.pt)

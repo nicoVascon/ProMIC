@@ -1,0 +1,12 @@
+[submodule "cdip-core"]
+	path = repos/cdip-core
+	url = https://github.com/nicoVascon/cdip-core.git
+[submodule "cdip-detection"]
+	path = repos/cdip-detection
+	url = https://github.com/nicoVascon/cdip-detection.git
+[submodule "cdip-segmentation"]
+	path = repos/cdip-segmentation
+	url = https://github.com/nicoVascon/cdip-segmentation.git
+[submodule "cdip-base_models"]
+	path = repos/cdip-base_models
+	url = https://github.com/nicoVascon/cdip-base_models.git
